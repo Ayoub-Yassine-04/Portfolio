@@ -72,13 +72,12 @@ export const featuredProjects = [
     category: 'Analytics',
     stack: ['SQL', 'BigQuery', 'Funnel analysis'],
     pitch:
-      'Where does an online store actually lose its buyers? 354,970 sessions of GA4 ecommerce data, queried in BigQuery.',
+      'I wanted to see where an online store loses its buyers, so I analyzed three months of real store traffic.',
     bullets: [
-      'Overall conversion was 1.60%, and the two big leaks were product page to cart and checkout to purchase, each converting at roughly 15%.',
-      'Compared channels on revenue per session, not just traffic: shop referral converted at 2.50%, paid search at 1.07%.',
-      'Wrote the recommendation the way a marketing team would use it: fix the product page and checkout before buying more traffic.',
-      'Built in phases: traffic and conversion first, then channel comparison, then the funnel, then the written recommendation.',
-      'Revenue per session was the comparison metric, because traffic volume alone hides which channels bring buyers.',
+      'I used SQL in BigQuery on 354,970 visits to a Google merchandise store and worked out how many ended in a purchase. The answer was 1.60%.',
+      'Then I followed the buying journey step by step. Most people dropped off in two places: only about 15% of people who viewed a product put it in their cart, and only about 15% of people who started checkout finished buying.',
+      'I also compared where visitors came from. People arriving through shop referrals bought at 2.50%, while paid search only converted at 1.07%, so the ads were bringing weaker traffic than the free referrals.',
+      'I finished by writing up what I would fix first: the product page and checkout, before spending more on ads to bring in traffic that does not buy.',
     ],
   },
   {
@@ -87,13 +86,12 @@ export const featuredProjects = [
     category: 'Analytics',
     stack: ['Python', 'scikit-learn', 'TF-IDF', 'Logistic regression'],
     pitch:
-      'Can a model find the fit complaints hiding inside polite, positive-sounding reviews?',
+      'I am building a tool that reads clothing reviews and finds the unhappy customers hiding inside polite ones.',
     bullets: [
-      'Baseline model on 22,641 clothing reviews catches 84% of unhappy customers, judged on precision and recall for that class because accuracy is misleading when 82% of reviews are positive.',
-      'Error analysis found the pattern: design praise outvotes fit complaints, but fit is what decides whether a garment gets kept.',
-      'Next layer tags themes such as fit, sizing, fabric, and quality, then grades them against hand-labeled reviews.',
-      'The baseline is TF-IDF plus logistic regression, deliberately simple, so every later improvement has something honest to beat.',
-      'Missed unhappy reviews were mostly polite and mixed: praise for the design, complaint about the fit, verdict in the second half.',
+      'I started with 22,641 real clothing reviews. Most are positive, so a lazy model could guess "happy" every time and still look accurate. I judged mine on how many unhappy customers it actually caught.',
+      'My first model catches 84% of the unhappy reviewers. When it flags someone as unhappy it is right 59% of the time, which is the trade-off I chose, because missing an unhappy customer costs more than a false alarm.',
+      'Then I read the reviews it got wrong. The pattern was clear: people praise the design, then complain about the fit. The praise outvotes the complaint, but fit is what decides whether a piece of clothing gets kept or returned.',
+      'Next I am adding tags for themes like fit, sizing, fabric, and quality, and checking them against reviews I label by hand.',
     ],
   },
   {
@@ -102,12 +100,12 @@ export const featuredProjects = [
     category: 'Analytics',
     stack: ['Python', 'Streamlit', 'Google Sheets', 'Google Drive API'],
     pitch:
-      'A live dashboard and data pipeline for a mobile platform with 7,000+ users.',
+      'At Ubiq the team needed one place to see how their 7,000+ users were behaving, so I built it.',
     bullets: [
-      'Defined the metrics framework first, density, content velocity, user velocity, and identity, then built the dashboard around it.',
-      'Cohort views, onboarding funnel, and day-1 and day-7 retention, with school-by-school comparisons.',
-      'A Google Sheets caching layer for pre-computed user metrics cut dashboard load time from minutes to under a second.',
-      'The pipeline ingested daily user snapshot files automatically, so the dashboard stayed current without manual updates.',
+      'First I decided what was worth measuring: how active each school community was, how much content people posted, how fast new users joined, and whether people came back after day one and day seven.',
+      'Then I built a dashboard in Python and Streamlit showing those numbers, with views by school and by when users joined.',
+      'The data updated itself every day from new user files, so nobody had to refresh it by hand.',
+      'It was slow at first, taking minutes to load. I pre-computed the numbers and stored them, which brought loading down to under a second.',
     ],
   },
   {
@@ -116,11 +114,11 @@ export const featuredProjects = [
     category: 'Research',
     stack: ['SPSS', 'Statistical analysis'],
     pitch:
-      'Which of Europe’s top five soccer leagues is actually the most competitive?',
+      'I wanted to know which of Europe\u2019s top five soccer leagues is actually the most competitive, so I checked ten seasons of data.',
     bullets: [
-      'Compared league finishes, UEFA Champions League results, and goals scored and conceded.',
-      'Found the English Premier League most competitive, with the most different top-four teams, and Italy’s Serie A close behind, with many different winners.',
-      'Built the dataset across ten seasons of the five leagues so the comparison was not based on one unusual year.',
+      'I built a dataset covering ten seasons across the Premier League, La Liga, Serie A, Bundesliga, and Ligue 1.',
+      'I compared how many different teams finished in the top four, how many different champions there were, and goals scored and conceded.',
+      'The Premier League came out most competitive, with the most different top-four teams. Serie A was close behind, with the most different winners.',
     ],
   },
   {
@@ -129,10 +127,10 @@ export const featuredProjects = [
     category: 'Research',
     stack: ['Market research', 'Statistical analysis', 'Excel'],
     pitch:
-      'Tracking a collectibles market over time, and explaining why prices moved.',
+      'For a Boston University research project, I tracked comic-book prices over time and worked out why they moved.',
     bullets: [
-      'Tracked comic-book prices across time periods and researched period events to explain price changes.',
-      'Produced weekly market reports plus research on price drivers for the project team.',
+      'Each week I collected prices, then researched what was happening in that period, like a movie release or a character getting popular, to explain the changes.',
+      'I wrote a weekly report for the team. My first versions were too technical, so I learned to write the same findings in plain language for people who are not data people.',
     ],
   },
 ]
