@@ -40,7 +40,6 @@ export const experience = [
       'Analyzed historical comic-book market data to identify trends in pricing and media influence for a marketing research paper on industry evolution.',
       'Tracked prices across time periods and researched period events to explain price moves.',
       'Produced weekly reports and data visualizations for project collaborators, and rewrote them for non-data readers after feedback that the first versions were too technical.',
-      'That feedback changed how I report: the same finding, written for the person who has to use it, not the person who computed it.',
     ],
   },
   {
