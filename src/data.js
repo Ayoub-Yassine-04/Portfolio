@@ -51,7 +51,6 @@ export const experience = [
       'Analyzed markets and consumer datasets to identify behavioral trends for client-facing marketing projects.',
       'Organized large datasets in Excel, identifying consumer behavior patterns and performance.',
       'Worked with research, engineering, and sales teams to understand how insights inform client strategies.',
-      'MScience sells structured datasets and reports to financial institutions and corporations, so the marketing work sat close to the data itself.',
     ],
   },
   {
