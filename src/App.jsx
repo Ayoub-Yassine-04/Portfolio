@@ -100,9 +100,8 @@ export default function App() {
             <p className="hero-para">
               I want to work where marketing meets data: understanding <span className="rotator" key={word}>{words[word]}</span>,
               measuring what actually works, and helping teams make better decisions
-              because of it. Recently that meant a <a href="#projects">dashboard for 7,000+ users at Ubiq</a>,
-              a <a href="#projects">GA4 ecommerce analysis in BigQuery</a>, and judging
-              where an AI model's labels break on 406 vaccination tweets.
+              because of it. Recently that meant a <a href="#projects">dashboard for 7,000+ users at Ubiq</a> and
+              a <a href="#projects">GA4 ecommerce analysis in BigQuery.</a>
             </p>
             <p className="hero-links">
               <a href="#projects">Selected work ↓</a>

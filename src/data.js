@@ -8,7 +8,7 @@ export const experience = [
   {
     role: 'Research Assistant',
     org: 'Boston University',
-    place: '',
+    place: 'Boston, MA',
     dates: 'October 2026 - December 2026',
     bullets: [
       'Quantitative content analysis of tweets about vaccination, collected using keywords such as “vaccine,” “vaccination,” and “vax.”',
@@ -27,7 +27,6 @@ export const experience = [
       'Engineered a data pipeline in Python using the Google Drive and Google Sheets APIs that ingested daily user snapshots, computed metrics, and served them through a live Streamlit dashboard.',
       'Defined the metrics framework for the dashboard: density, content velocity, user velocity, and identity, plus onboarding funnel and day-1 and day-7 retention.',
       'Compared Mixpanel, Amplitude, and Firebase to benchmark retention visualization and inform the dashboard design.',
-      'Worked foundation first: deciding exactly which data the team needed before building, instead of pulling everything and polishing the front end.',
       'A caching layer for pre-computed metrics cut dashboard load time from minutes to under a second.',
     ],
   },
@@ -56,7 +55,7 @@ export const experience = [
   {
     role: 'Preschool Teacher',
     org: 'Perry School',
-    place: '',
+    place: 'New York, NY',
     dates: 'Summers 2024, 2025, and 2026',
     bullets: [
       'Taught, assisted, and later led a classroom, planning activities that kept children engaged and challenged.',
