@@ -166,7 +166,7 @@ export default function App() {
             I follow soccer and basketball tactically — shape, pressing, how a coach changes a game — not just highlights. I love talking sports especially if you're a Manchester United or New York Knicks fan like myself.
           </p>
           <p className="about-p">
-            Other than sports I like listening to new music, more specifically jazz and instrumental music. I am also interested in learning about the planet before humans were around. Lastly I am a big fan of video games, Metal Gear Solid and Elden Ring being among my favorites.
+            Other than sports I like listening to new music and finding new artists. I am also interested in learning about the history of the planet. Lastly I am a big fan of video games, Metal Gear Solid and Elden Ring being among my favorites.
           </p>
           </div>
           <Slideshow />
